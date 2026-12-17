@@ -5,5 +5,17 @@
         <link>https://raw.githubusercontent.com/stegidi/trasloco-releases/main/appcast.xml</link>
         <description>Nuove versioni e aggiornamenti per Trasloco.</description>
         <language>it</language>
+        <item>
+            <title>Trasloco 1.0</title>
+            <sparkle:releaseNotesLink>https://github.com/stegidi/trasloco-releases/releases/tag/v1.0</sparkle:releaseNotesLink>
+            <pubDate>Thu, 17 Dec 2026 13:55:57 +0100</pubDate>
+            <enclosure
+                url="https://github.com/stegidi/trasloco-releases/releases/download/v1.0/Trasloco.zip"
+                sparkle:version="1"
+                sparkle:shortVersionString="1.0"
+                sparkle:edSignature="oWaDs1k+dXnj4qLv7cOPUUjfMLo/jHS5adNk1PT29KmCW9IL95581fxga2g0an/rk2IWMr9afOrz3Ua7GVRtBw=="
+                length="1416099"
+                type="application/octet-stream" />
+        </item>
     </channel>
 </rss>
